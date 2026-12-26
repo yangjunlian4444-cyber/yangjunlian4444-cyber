@@ -102,13 +102,6 @@
   <img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yangjunlian4444-cyber&theme=github" alt="GitHub Profile Summary" />
 </picture>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yangjunlian4444-cyber&theme=tokyonight&hide_border=true" />
-  <img src="https://streak-stats.demolab.com?user=yangjunlian4444-cyber&hide_border=true" alt="GitHub Streak" />
-</picture>
-
 </div>
 
 ---
