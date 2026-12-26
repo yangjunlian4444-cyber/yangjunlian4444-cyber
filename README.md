@@ -98,12 +98,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yangjunlian4444-cyber&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yangjunlian4444-cyber&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yangjunlian4444-cyber&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yangjunlian4444-cyber&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yangjunlian4444-cyber&theme=github_dark" />
+  <img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yangjunlian4444-cyber&theme=github" alt="GitHub Profile Summary" />
 </picture>
 
 <br/>
